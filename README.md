@@ -1,7 +1,30 @@
 # oasis
 
-Shared root namespace for OASIS documents. It declares `OASIS` and nothing else; a package named `oasis-x` extends it with `OASIS.X`.
+Shared root namespace for OASIS documents.
 
-## Laws
+Class: standard.
 
-- `OASIS` is an uninhabited namespace. A package named `oasis-x` declares `OASIS.X` beneath it and depends on this package.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/oasis", branch: "main")`
+- `.product(name: "OASIS", package: "oasis")`
+
+## Products
+
+- `OASIS` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### OASIS
+
+- `OASIS` (enum)
